@@ -4,6 +4,8 @@ Humanoid locomotion policy adaptation from Earth gravity to Mars gravity.
 The project compares training from scratch, full fine-tuning, and LoRA using
 PPO, Gymnasium's `Humanoid-v5`, MuJoCo, and PyTorch.
 
+[Low-Rank Adaptation of Humanoid Locomotion under a Gravity Shift (PDF)](paper.pdf)
+
 ## Installation
 
 Requires Python 3.13 or later. Pinned dependencies were tested with Python 3.13.15

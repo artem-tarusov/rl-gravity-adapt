@@ -1,10 +1,19 @@
 # rl-gravity-adapt
 
-Humanoid locomotion policy adaptation from Earth gravity to Mars gravity.
-The project compares training from scratch, full fine-tuning, and LoRA using
-PPO, Gymnasium's `Humanoid-v5`, MuJoCo, and PyTorch.
+## Paper
 
-[Low-Rank Adaptation of Humanoid Locomotion under a Gravity Shift (PDF)](paper.pdf)
+**Low-Rank Adaptation of Humanoid Locomotion under a Gravity Shift**\
+[Read the paper (PDF)](paper.pdf)
+
+### Abstract
+
+A change in gravity can disrupt learned locomotion. This study examines Humanoid-v5 locomotion under a simulated change from Earth to Mars gravity using small multilayer perceptron policies. Without adaptation, the fraction of episodes reaching the time limit falls from 97.0% to 5.1%. The study compares full fine-tuning, last-layer adaptation, and Low-Rank Adaptation (LoRA) applied to the actor alone or to both actor and critic. Each method uses Proximal Policy Optimization (PPO) to adapt the same ten Earth-trained policies within a common Mars interaction budget. Full fine-tuning achieves the highest mean return. Last-layer adaptation provides a competitive baseline with fewer trainable parameters. At higher ranks, both LoRA variants achieve higher mean return and forward displacement than their corresponding last-layer baselines while using fewer trainable parameters than full fine-tuning. For example, rank-32 Actor–Critic LoRA uses 71.9% fewer trainable parameters and achieves an 8.8% lower mean return than full fine-tuning.
+
+## Project overview
+
+Humanoid locomotion policy adaptation from Earth gravity to Mars gravity.
+The project compares training from scratch, full fine-tuning, last-layer adaptation, and LoRA using
+PPO, Gymnasium's `Humanoid-v5`, MuJoCo, and PyTorch.
 
 ## Installation
 
